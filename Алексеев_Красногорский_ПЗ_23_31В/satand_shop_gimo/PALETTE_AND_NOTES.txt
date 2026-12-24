@@ -1,0 +1,21 @@
+STAND SHOP — GIMP SOURCE PACK
+Canvas: 1600 x 700 px, RGBA
+Layers in .ora:
+1. Typography and logo
+2. Purple burst shapes
+3. Manga halftone and speedlines
+4. Background
+
+Palette:
+BG #171321
+Panel #211D2C
+Purple #A66BFF
+Purple dark #7544C8
+Cream #F4EBDD
+Gold #E7B84B
+Muted #B8AEC8
+Pink #E78AB5
+
+Open stand_shop_gimp_source.ora in GIMP. Layers remain separate and editable.
+Then use File > Save As to save a native .XCF copy.
+Note: these are original generic design assets for the prototype, not official JoJo artwork.
